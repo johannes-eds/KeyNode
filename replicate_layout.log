@@ -1,0 +1,365 @@
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 473:Plugin executed on: 'win32'
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 474:Plugin executed with python version: '3.11.5 (main, Jan 23 2026, 07:39:48) [MSC v.1944 64 bit (AMD64)]'
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 475:KiCad build version: 10.0.3
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 476:Plugin version: 5.0.1
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 477:Frame repr: <wx._core.Frame object at 0x00000231FC6853F0>
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 501:Preparing replicator with D14 as a reference
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.replicate_layout 118:getting a list of all footprints on board
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 549:source anchor footprint is 'D14'
+Located on: ['usb_interface3']
+With filenames: ['usb_interface.kicad_sch']
+With sheet_id:['usb_interface3']
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 556:Corresponding footprints are 
+[('D12', ['usb_interface1']), ('D13', ['usb_interface2']), ('D14', ['usb_interface3']), ('D11', ['usb_interface'])]
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 568:Showing dialog
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'usb_interface3', file:'usb_interface.kicad_sch'
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:34 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['usb_interface'], ['usb_interface1'], ['usb_interface2']]
+12-06 10:37:35 root 156:possible dst fp: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:35 root 160:src nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:35 root 161:norm nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:35 root 169:dst fp: D12, sheet path: usb_interface, fp path: usb_interface1
+12-06 10:37:35 root 169:dst fp: D13, sheet path: usb_interface, fp path: usb_interface2
+12-06 10:37:35 root 169:dst fp: D14, sheet path: usb_interface, fp path: usb_interface3
+12-06 10:37:35 root 169:dst fp: D11, sheet path: usb_interface, fp path: usb_interface
+12-06 10:37:35 root 178:checking dst fp: D12
+12-06 10:37:35 root 182:dst nets: ['/usb_interface1/USB_D+', 'GND', '/usb_interface1/USB_D-', 'VBUS', '']
+12-06 10:37:35 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:35 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:35 root 178:checking dst fp: D13
+12-06 10:37:35 root 182:dst nets: ['/usb_interface2/USB_D+', 'GND', '/usb_interface2/USB_D-', 'VBUS', '']
+12-06 10:37:35 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:35 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:35 root 178:checking dst fp: D14
+12-06 10:37:35 root 182:dst nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:35 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:35 root 186:matching nets: {'', 'USB_D-', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:35 root 178:checking dst fp: D11
+12-06 10:37:35 root 182:dst nets: ['/usb_interface/USB_D+', 'GND', '/usb_interface/USB_D-', 'VBUS', '']
+12-06 10:37:35 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:35 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:35 root 190:matching nets count: [('D12', 5), ('D13', 5), ('D14', 5), ('D11', 5)]
+12-06 10:37:35 root 169:dst fp: D12, sheet path: usb_interface1, fp path: usb_interface1
+12-06 10:37:35 root 169:dst fp: D13, sheet path: usb_interface1, fp path: usb_interface2
+12-06 10:37:35 root 169:dst fp: D14, sheet path: usb_interface1, fp path: usb_interface3
+12-06 10:37:35 root 169:dst fp: D11, sheet path: usb_interface1, fp path: usb_interface
+12-06 10:37:35 root 169:dst fp: D12, sheet path: usb_interface2, fp path: usb_interface1
+12-06 10:37:35 root 169:dst fp: D13, sheet path: usb_interface2, fp path: usb_interface2
+12-06 10:37:35 root 169:dst fp: D14, sheet path: usb_interface2, fp path: usb_interface3
+12-06 10:37:35 root 169:dst fp: D11, sheet path: usb_interface2, fp path: usb_interface
+12-06 10:37:35 root 193:list of found dst fps: ['D12', 'D12', 'D13']
+12-06 10:37:35 root 196:list of sheets for listbox: ['usb_interface (D12)', 'usb_interface1 (D12)', 'usb_interface2 (D13)']
+12-06 10:37:35 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['usb_interface3']
+12-06 10:37:35 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+12-06 10:37:35 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 435:Using frame-relative dialog position
+12-06 10:37:35 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 580:Dialog position: wx.Point(3009, 92)
+12-06 10:37:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'usb_interface3', file:'usb_interface.kicad_sch'
+12-06 10:37:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['usb_interface'], ['usb_interface1'], ['usb_interface2']]
+12-06 10:37:42 root 156:possible dst fp: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:42 root 160:src nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:42 root 161:norm nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:42 root 169:dst fp: D12, sheet path: usb_interface, fp path: usb_interface1
+12-06 10:37:42 root 169:dst fp: D13, sheet path: usb_interface, fp path: usb_interface2
+12-06 10:37:42 root 169:dst fp: D14, sheet path: usb_interface, fp path: usb_interface3
+12-06 10:37:42 root 169:dst fp: D11, sheet path: usb_interface, fp path: usb_interface
+12-06 10:37:42 root 178:checking dst fp: D12
+12-06 10:37:42 root 182:dst nets: ['/usb_interface1/USB_D+', 'GND', '/usb_interface1/USB_D-', 'VBUS', '']
+12-06 10:37:42 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:42 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:42 root 178:checking dst fp: D13
+12-06 10:37:42 root 182:dst nets: ['/usb_interface2/USB_D+', 'GND', '/usb_interface2/USB_D-', 'VBUS', '']
+12-06 10:37:42 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:42 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:42 root 178:checking dst fp: D14
+12-06 10:37:42 root 182:dst nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:42 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:42 root 186:matching nets: {'', 'USB_D-', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:42 root 178:checking dst fp: D11
+12-06 10:37:42 root 182:dst nets: ['/usb_interface/USB_D+', 'GND', '/usb_interface/USB_D-', 'VBUS', '']
+12-06 10:37:42 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:42 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:42 root 190:matching nets count: [('D12', 5), ('D13', 5), ('D14', 5), ('D11', 5)]
+12-06 10:37:42 root 169:dst fp: D12, sheet path: usb_interface1, fp path: usb_interface1
+12-06 10:37:42 root 169:dst fp: D13, sheet path: usb_interface1, fp path: usb_interface2
+12-06 10:37:42 root 169:dst fp: D14, sheet path: usb_interface1, fp path: usb_interface3
+12-06 10:37:42 root 169:dst fp: D11, sheet path: usb_interface1, fp path: usb_interface
+12-06 10:37:42 root 169:dst fp: D12, sheet path: usb_interface2, fp path: usb_interface1
+12-06 10:37:42 root 169:dst fp: D13, sheet path: usb_interface2, fp path: usb_interface2
+12-06 10:37:42 root 169:dst fp: D14, sheet path: usb_interface2, fp path: usb_interface3
+12-06 10:37:42 root 169:dst fp: D11, sheet path: usb_interface2, fp path: usb_interface
+12-06 10:37:42 root 193:list of found dst fps: ['D12', 'D12', 'D13']
+12-06 10:37:42 root 196:list of sheets for listbox: ['usb_interface (D12)', 'usb_interface1 (D12)', 'usb_interface2 (D13)']
+12-06 10:37:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['usb_interface3']
+12-06 10:37:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+12-06 10:37:43 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'usb_interface3', file:'usb_interface.kicad_sch'
+12-06 10:37:43 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:43 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:43 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['usb_interface'], ['usb_interface1'], ['usb_interface2']]
+12-06 10:37:43 root 156:possible dst fp: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:43 root 160:src nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:43 root 161:norm nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:43 root 169:dst fp: D12, sheet path: usb_interface, fp path: usb_interface1
+12-06 10:37:43 root 169:dst fp: D13, sheet path: usb_interface, fp path: usb_interface2
+12-06 10:37:43 root 169:dst fp: D14, sheet path: usb_interface, fp path: usb_interface3
+12-06 10:37:43 root 169:dst fp: D11, sheet path: usb_interface, fp path: usb_interface
+12-06 10:37:43 root 178:checking dst fp: D12
+12-06 10:37:43 root 182:dst nets: ['/usb_interface1/USB_D+', 'GND', '/usb_interface1/USB_D-', 'VBUS', '']
+12-06 10:37:43 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:43 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:43 root 178:checking dst fp: D13
+12-06 10:37:43 root 182:dst nets: ['/usb_interface2/USB_D+', 'GND', '/usb_interface2/USB_D-', 'VBUS', '']
+12-06 10:37:43 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:43 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:43 root 178:checking dst fp: D14
+12-06 10:37:43 root 182:dst nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:43 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:43 root 186:matching nets: {'', 'USB_D-', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:43 root 178:checking dst fp: D11
+12-06 10:37:43 root 182:dst nets: ['/usb_interface/USB_D+', 'GND', '/usb_interface/USB_D-', 'VBUS', '']
+12-06 10:37:43 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:43 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:43 root 190:matching nets count: [('D12', 5), ('D13', 5), ('D14', 5), ('D11', 5)]
+12-06 10:37:43 root 169:dst fp: D12, sheet path: usb_interface1, fp path: usb_interface1
+12-06 10:37:43 root 169:dst fp: D13, sheet path: usb_interface1, fp path: usb_interface2
+12-06 10:37:43 root 169:dst fp: D14, sheet path: usb_interface1, fp path: usb_interface3
+12-06 10:37:43 root 169:dst fp: D11, sheet path: usb_interface1, fp path: usb_interface
+12-06 10:37:43 root 169:dst fp: D12, sheet path: usb_interface2, fp path: usb_interface1
+12-06 10:37:43 root 169:dst fp: D13, sheet path: usb_interface2, fp path: usb_interface2
+12-06 10:37:43 root 169:dst fp: D14, sheet path: usb_interface2, fp path: usb_interface3
+12-06 10:37:43 root 169:dst fp: D11, sheet path: usb_interface2, fp path: usb_interface
+12-06 10:37:43 root 193:list of found dst fps: ['D12', 'D12', 'D13']
+12-06 10:37:43 root 196:list of sheets for listbox: ['usb_interface (D12)', 'usb_interface1 (D12)', 'usb_interface2 (D13)']
+12-06 10:37:43 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['usb_interface3']
+12-06 10:37:43 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+12-06 10:37:44 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'usb_interface3', file:'usb_interface.kicad_sch'
+12-06 10:37:44 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:44 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:44 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['usb_interface'], ['usb_interface1'], ['usb_interface2']]
+12-06 10:37:44 root 156:possible dst fp: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:44 root 160:src nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:44 root 161:norm nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:44 root 169:dst fp: D12, sheet path: usb_interface, fp path: usb_interface1
+12-06 10:37:44 root 169:dst fp: D13, sheet path: usb_interface, fp path: usb_interface2
+12-06 10:37:44 root 169:dst fp: D14, sheet path: usb_interface, fp path: usb_interface3
+12-06 10:37:44 root 169:dst fp: D11, sheet path: usb_interface, fp path: usb_interface
+12-06 10:37:44 root 178:checking dst fp: D12
+12-06 10:37:44 root 182:dst nets: ['/usb_interface1/USB_D+', 'GND', '/usb_interface1/USB_D-', 'VBUS', '']
+12-06 10:37:44 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:44 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:44 root 178:checking dst fp: D13
+12-06 10:37:44 root 182:dst nets: ['/usb_interface2/USB_D+', 'GND', '/usb_interface2/USB_D-', 'VBUS', '']
+12-06 10:37:44 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:44 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:44 root 178:checking dst fp: D14
+12-06 10:37:44 root 182:dst nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:44 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:44 root 186:matching nets: {'', 'USB_D-', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:44 root 178:checking dst fp: D11
+12-06 10:37:44 root 182:dst nets: ['/usb_interface/USB_D+', 'GND', '/usb_interface/USB_D-', 'VBUS', '']
+12-06 10:37:44 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:44 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:44 root 190:matching nets count: [('D12', 5), ('D13', 5), ('D14', 5), ('D11', 5)]
+12-06 10:37:44 root 169:dst fp: D12, sheet path: usb_interface1, fp path: usb_interface1
+12-06 10:37:44 root 169:dst fp: D13, sheet path: usb_interface1, fp path: usb_interface2
+12-06 10:37:44 root 169:dst fp: D14, sheet path: usb_interface1, fp path: usb_interface3
+12-06 10:37:44 root 169:dst fp: D11, sheet path: usb_interface1, fp path: usb_interface
+12-06 10:37:44 root 169:dst fp: D12, sheet path: usb_interface2, fp path: usb_interface1
+12-06 10:37:44 root 169:dst fp: D13, sheet path: usb_interface2, fp path: usb_interface2
+12-06 10:37:44 root 169:dst fp: D14, sheet path: usb_interface2, fp path: usb_interface3
+12-06 10:37:44 root 169:dst fp: D11, sheet path: usb_interface2, fp path: usb_interface
+12-06 10:37:44 root 193:list of found dst fps: ['D12', 'D12', 'D13']
+12-06 10:37:44 root 196:list of sheets for listbox: ['usb_interface (D12)', 'usb_interface1 (D12)', 'usb_interface2 (D13)']
+12-06 10:37:44 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['usb_interface3']
+12-06 10:37:44 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+12-06 10:37:48 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'usb_interface3', file:'usb_interface.kicad_sch'
+12-06 10:37:48 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:48 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:48 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['usb_interface'], ['usb_interface1'], ['usb_interface2']]
+12-06 10:37:48 root 156:possible dst fp: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:48 root 160:src nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:48 root 161:norm nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:48 root 169:dst fp: D12, sheet path: usb_interface, fp path: usb_interface1
+12-06 10:37:48 root 169:dst fp: D13, sheet path: usb_interface, fp path: usb_interface2
+12-06 10:37:48 root 169:dst fp: D14, sheet path: usb_interface, fp path: usb_interface3
+12-06 10:37:48 root 169:dst fp: D11, sheet path: usb_interface, fp path: usb_interface
+12-06 10:37:48 root 178:checking dst fp: D12
+12-06 10:37:48 root 182:dst nets: ['/usb_interface1/USB_D+', 'GND', '/usb_interface1/USB_D-', 'VBUS', '']
+12-06 10:37:48 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:48 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:48 root 178:checking dst fp: D13
+12-06 10:37:48 root 182:dst nets: ['/usb_interface2/USB_D+', 'GND', '/usb_interface2/USB_D-', 'VBUS', '']
+12-06 10:37:48 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:48 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:48 root 178:checking dst fp: D14
+12-06 10:37:48 root 182:dst nets: ['GND', 'VBUS', '', '/usb_interface3/USB_D-', '/usb_interface3/USB_D+']
+12-06 10:37:48 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:48 root 186:matching nets: {'', 'USB_D-', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:48 root 178:checking dst fp: D11
+12-06 10:37:48 root 182:dst nets: ['/usb_interface/USB_D+', 'GND', '/usb_interface/USB_D-', 'VBUS', '']
+12-06 10:37:48 root 183:norm dst nets: ['', 'GND', 'USB_D+', 'USB_D-', 'VBUS']
+12-06 10:37:48 root 186:matching nets: {'USB_D-', '', 'GND', 'VBUS', 'USB_D+'}
+12-06 10:37:48 root 190:matching nets count: [('D12', 5), ('D13', 5), ('D14', 5), ('D11', 5)]
+12-06 10:37:48 root 169:dst fp: D12, sheet path: usb_interface1, fp path: usb_interface1
+12-06 10:37:48 root 169:dst fp: D13, sheet path: usb_interface1, fp path: usb_interface2
+12-06 10:37:48 root 169:dst fp: D14, sheet path: usb_interface1, fp path: usb_interface3
+12-06 10:37:48 root 169:dst fp: D11, sheet path: usb_interface1, fp path: usb_interface
+12-06 10:37:48 root 169:dst fp: D12, sheet path: usb_interface2, fp path: usb_interface1
+12-06 10:37:48 root 169:dst fp: D13, sheet path: usb_interface2, fp path: usb_interface2
+12-06 10:37:48 root 169:dst fp: D14, sheet path: usb_interface2, fp path: usb_interface3
+12-06 10:37:48 root 169:dst fp: D11, sheet path: usb_interface2, fp path: usb_interface
+12-06 10:37:48 root 193:list of found dst fps: ['D12', 'D12', 'D13']
+12-06 10:37:48 root 196:list of sheets for listbox: ['usb_interface (D12)', 'usb_interface1 (D12)', 'usb_interface2 (D13)']
+12-06 10:37:48 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['usb_interface3']
+12-06 10:37:48 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'usb_interface3', file:'usb_interface.kicad_sch'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['D12', 'D13', 'D14', 'D11']
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['usb_interface'], ['usb_interface1'], ['usb_interface2']]
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 280:Replicating layout
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 289:Starting replication of sheets: [['usb_interface'], ['usb_interface1'], ['usb_interface2']]
+on level: ['usb_interface3']
+with tracks=True, zone=True, text=False, text=False, intersecting=False, remove=False, locked footprints=False, group_only=False
+12-06 10:37:52 root 372:updating GUI message: 'Preparing for replication'
+12-06 10:37:52 root 377:updating GUI with: 0
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 359:Getting the list of source footprints
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 369:Getting the list of all the remaining footprints
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 376:Getting source tracks
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 380:Getting source zones
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 384:Getting source text items
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 388:Getting source drawing items
+12-06 10:37:52 root 372:updating GUI message: 'Replicating footprints'
+12-06 10:37:52 root 377:updating GUI with: 0
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 900:Replicating footprints
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 907:Replicating footprints on sheet ['usb_interface']
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'D14'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'D11'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:5f519182-a9d4-4d1a-9f90-8647e46d1669
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:98a298ca-89e7-4b1a-ad9a-f7f21c407749
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:e9a61fbb-3b8e-4347-bd8d-f93a613cf3bc
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:720a2035-455e-4d7f-a6c1-07970142a700
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:7b3ec7de-9f71-47db-b24b-86fb5a19ed1d
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:08e3b6b6-56d6-4154-9ebd-018816617bf1
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'USB4'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '11BC3748-808D-4D4D-86B8-3BD2F42E6A85'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '11BC3748-808D-4D4D-86B8-3BD2F42E6A85'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'USB1'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:04e93df5-2710-49a8-a4f8-3b3e30682679
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:2f8e8cce-9714-47fb-bc42-832053072535
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:11d0dec5-e30a-4462-8512-6e544ac64b05
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:46ba7057-19e4-43f9-9f54-c059e1bf7cb6
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:d6be83f8-0b6d-4657-8b45-e65792219b90
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:ebc9e1f1-71f3-4b77-baaf-b8a4f40db25e
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'U10'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '534BD28F-EDB3-45EC-B84A-15F472222662'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '534BD28F-EDB3-45EC-B84A-15F472222662'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'U7'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:990875f1-7d0e-4759-b8cd-107590177e4a
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:e9212e60-54c6-470e-8f17-8681f69cb73b
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:ce2dafb1-f793-444f-8987-3ca38defde68
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:b58b3247-d907-40e6-af0f-1be564b6f86a
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:963b5299-8f99-47e9-9b8c-a9639bd2c2eb
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:1de37555-657a-4c54-b4f0-85ecd1b724ea
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 907:Replicating footprints on sheet ['usb_interface1']
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'D14'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'D12'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:5f519182-a9d4-4d1a-9f90-8647e46d1669
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:dc236f0b-6383-4a72-91ff-389076d657cd
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:e9a61fbb-3b8e-4347-bd8d-f93a613cf3bc
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:c33af15b-229a-41ac-b4f1-1d13cfd50f06
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:7b3ec7de-9f71-47db-b24b-86fb5a19ed1d
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:e8d21a63-e82f-428c-8dc7-866a0e90e343
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'USB4'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '11BC3748-808D-4D4D-86B8-3BD2F42E6A85'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '11BC3748-808D-4D4D-86B8-3BD2F42E6A85'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'USB2'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:04e93df5-2710-49a8-a4f8-3b3e30682679
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:2eb9b33b-a8df-4cb4-b532-bf503e0ceaef
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:11d0dec5-e30a-4462-8512-6e544ac64b05
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:e472ab3e-7b6a-464e-8ad1-118f468a8b0a
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:d6be83f8-0b6d-4657-8b45-e65792219b90
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:4b6d857e-5e77-4d52-a572-fa42fa2d7b25
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'U10'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '534BD28F-EDB3-45EC-B84A-15F472222662'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '534BD28F-EDB3-45EC-B84A-15F472222662'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'U8'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:990875f1-7d0e-4759-b8cd-107590177e4a
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:877566af-7c0c-48ac-9263-2a56f959dfe6
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:ce2dafb1-f793-444f-8987-3ca38defde68
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:624dec9e-bbee-451a-9eb7-2a35a6aae0e3
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:963b5299-8f99-47e9-9b8c-a9639bd2c2eb
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:1a8c99c6-6ca9-4ad0-9826-df0d30e7d80d
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 907:Replicating footprints on sheet ['usb_interface2']
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'D14'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'D13'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:5f519182-a9d4-4d1a-9f90-8647e46d1669
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:947d0179-2aa9-4a7e-b2f0-9df620bb82da
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:e9a61fbb-3b8e-4347-bd8d-f93a613cf3bc
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:6efc75ce-fbe5-4473-b5cd-7b772e78372a
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:7b3ec7de-9f71-47db-b24b-86fb5a19ed1d
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:c39f227c-049d-49b3-99f7-51c799ce6c7e
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'USB4'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '11BC3748-808D-4D4D-86B8-3BD2F42E6A85'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '11BC3748-808D-4D4D-86B8-3BD2F42E6A85'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'USB3'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:04e93df5-2710-49a8-a4f8-3b3e30682679
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:1adef938-f81b-42b9-9247-889b3d0340d4
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:11d0dec5-e30a-4462-8512-6e544ac64b05
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:ab010f93-f67b-48ea-af29-10a5ac6c9f4f
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:d6be83f8-0b6d-4657-8b45-e65792219b90
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:736fa4c6-ca41-4f05-acc3-31c6dfad0fb3
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'U10'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '534BD28F-EDB3-45EC-B84A-15F472222662'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '534BD28F-EDB3-45EC-B84A-15F472222662'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'U9'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:990875f1-7d0e-4759-b8cd-107590177e4a
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:f456b2f9-eb68-4ab6-9644-e22f5fdcb692
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:ce2dafb1-f793-444f-8987-3ca38defde68
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:e3c9f856-1984-4cb7-92c5-a1ea05d5245b
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:963b5299-8f99-47e9-9b8c-a9639bd2c2eb
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:19fd9664-539c-4999-a9e3-6b5dcd0af30d
+12-06 10:37:52 root 372:updating GUI message: 'Replicating tracks'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1051:Replicating tracks
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1057:Replicating tracks on sheet ['usb_interface']
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['usb_interface'] :[('/usb_interface3/USB_D-', '/usb_interface/USB_D-'), ('', ''), ('GND', 'GND'), ('/usb_interface3/USB_D+', '/usb_interface/USB_D+'), ('VBUS', 'VBUS')]
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1057:Replicating tracks on sheet ['usb_interface1']
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['usb_interface1'] :[('', ''), ('/usb_interface3/USB_D-', '/usb_interface1/USB_D-'), ('/usb_interface3/USB_D+', '/usb_interface1/USB_D+'), ('GND', 'GND'), ('VBUS', 'VBUS')]
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1057:Replicating tracks on sheet ['usb_interface2']
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['usb_interface2'] :[('', ''), ('/usb_interface3/USB_D+', '/usb_interface2/USB_D+'), ('GND', 'GND'), ('/usb_interface3/USB_D-', '/usb_interface2/USB_D-'), ('VBUS', 'VBUS')]
+12-06 10:37:52 root 372:updating GUI message: 'Replicating zones'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1121:Replicating zones
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1128:Replicating zones on sheet ['usb_interface']
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E0F96613-4EF2-4528-B7E6-150CBF34E014'
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['usb_interface'] :[('/usb_interface3/USB_D-', '/usb_interface/USB_D-'), ('', ''), ('GND', 'GND'), ('/usb_interface3/USB_D+', '/usb_interface/USB_D+'), ('VBUS', 'VBUS')]
+12-06 10:37:52 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 345:Fatal error when running Replicate layout plugin
+Traceback (most recent call last):
+  File "C:\Users\emund\Documents\KiCad\10.0\3rdparty\\plugins\com_github_MitjaNemec_ReplicateLayout\action_replicate_layout.py", line 292, in on_ok
+    self.replicator.replicate_layout(self.src_anchor_fp, self.src_anchor_fp.sheet_id[0:level + 1],
+  File "C:\Users\emund\Documents\KiCad\10.0\3rdparty\\plugins\com_github_MitjaNemec_ReplicateLayout\replicate_layout.py", line 340, in replicate_layout
+    self.replicate_zones(settings)
+  File "C:\Users\emund\Documents\KiCad\10.0\3rdparty\\plugins\com_github_MitjaNemec_ReplicateLayout\replicate_layout.py", line 1187, in replicate_zones
+    new_zone = zone.Duplicate(False).Cast()
+               ^^^^^^^^^^^^^^^^^^^^^
+TypeError: BOARD_ITEM.Duplicate() takes 1 positional argument but 2 were given

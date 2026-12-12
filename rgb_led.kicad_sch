@@ -1,0 +1,2455 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4ecceb5a-aee6-4ef7-bddc-57aa09470a36")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire
+		(pts
+			(xy 30.48 43.18) (xy 30.48 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0955ffd0-cd9e-48b4-a97b-8a63b4ec946c")
+	)
+	(wire
+		(pts
+			(xy 205.74 43.18) (xy 218.44 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d511c2b-c1b7-44a7-aef8-f0eb3006f8b3")
+	)
+	(wire
+		(pts
+			(xy 88.9 20.32) (xy 101.6 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d8cbb83-ec44-4cad-a905-915205aa7ae7")
+	)
+	(wire
+		(pts
+			(xy 147.32 43.18) (xy 160.02 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52769f4f-0e60-48a9-a0a0-5800d563032c")
+	)
+	(wire
+		(pts
+			(xy 130.81 31.75) (xy 118.11 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59a51461-b31c-4d99-a843-76746f589427")
+	)
+	(wire
+		(pts
+			(xy 118.11 20.32) (xy 130.81 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d0a64d2-912e-4a5c-8456-4c6bb7232a65")
+	)
+	(wire
+		(pts
+			(xy 176.53 43.18) (xy 189.23 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ef27580-a335-469f-bc52-f4ee8517c518")
+	)
+	(wire
+		(pts
+			(xy 118.11 43.18) (xy 130.81 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61dea0b2-baa7-4fa9-bb33-58eacba89959")
+	)
+	(wire
+		(pts
+			(xy 276.86 31.75) (xy 276.86 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7372c151-02fd-4d9c-b092-cfa5abccf3e9")
+	)
+	(wire
+		(pts
+			(xy 43.18 43.18) (xy 30.48 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e411e6-c1c7-4975-bacf-bdc70f856e3d")
+	)
+	(wire
+		(pts
+			(xy 264.16 31.75) (xy 276.86 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8590ac0a-b4a3-4de2-991a-b159dcadb33b")
+	)
+	(wire
+		(pts
+			(xy 176.53 20.32) (xy 189.23 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89551c9b-8310-4342-be33-14725bf9d8d4")
+	)
+	(wire
+		(pts
+			(xy 88.9 43.18) (xy 101.6 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d562c9b-1e96-41bf-bc02-a8a2113c369a")
+	)
+	(wire
+		(pts
+			(xy 43.18 31.75) (xy 30.48 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a90da208-3ede-41de-b6a7-c0aeebe5abf1")
+	)
+	(wire
+		(pts
+			(xy 59.69 20.32) (xy 72.39 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b44cf95a-d14d-429c-81ac-5aa24d844688")
+	)
+	(wire
+		(pts
+			(xy 264.16 20.32) (xy 276.86 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc2491f9-a82c-4989-a57c-ed273db1edc8")
+	)
+	(wire
+		(pts
+			(xy 234.95 20.32) (xy 247.65 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5f8b9ad-2359-4d5e-a989-54678f028740")
+	)
+	(wire
+		(pts
+			(xy 30.48 20.32) (xy 43.18 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d07e272c-0f09-41be-90b3-003dc9bbcd07")
+	)
+	(wire
+		(pts
+			(xy 205.74 20.32) (xy 218.44 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2777e4a-f741-4d43-847b-001b6dd7b225")
+	)
+	(wire
+		(pts
+			(xy 189.23 31.75) (xy 176.53 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd8d88df-828b-45fc-9a51-b3d20391bd66")
+	)
+	(wire
+		(pts
+			(xy 160.02 31.75) (xy 147.32 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4428150-cd93-4a8c-b0e6-c61202f7faa7")
+	)
+	(wire
+		(pts
+			(xy 147.32 20.32) (xy 160.02 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e84974f7-3692-4afc-9463-8e58b5b0e5d3")
+	)
+	(wire
+		(pts
+			(xy 72.39 31.75) (xy 59.69 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8e3a50e-4fc4-4ad1-87d4-a4a2c723d298")
+	)
+	(wire
+		(pts
+			(xy 247.65 31.75) (xy 234.95 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed44cd0d-bdb9-44c5-85c2-88bfe20810e2")
+	)
+	(wire
+		(pts
+			(xy 101.6 31.75) (xy 88.9 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5d5502d-90c5-46ae-9e06-553bf61e8d5f")
+	)
+	(wire
+		(pts
+			(xy 59.69 43.18) (xy 72.39 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcac39b6-5ca8-4424-b8b9-4798df59e87b")
+	)
+	(wire
+		(pts
+			(xy 218.44 31.75) (xy 205.74 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcefcc2c-9b97-423b-9275-f903d1a60781")
+	)
+	(hierarchical_label "RGB_DATA_IN"
+		(shape input)
+		(at 30.48 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4f7e8c14-41a5-4768-bcd3-4ee6315eef4d")
+	)
+	(hierarchical_label "RGB_DATA_OUT"
+		(shape input)
+		(at 218.44 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6fac23a-0cc6-4143-b622-c629fa63c527")
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 22.86 36.83 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "163e2987-781e-4b6d-95ae-1d365893ed1e")
+		(property "Reference" "C72"
+			(at 19.05 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 19.05 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
+			(at 21.8948 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 22.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 22.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 22.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "T491B107M010AT"
+			(at 22.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C90975"
+			(at 22.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "725df343-e4b1-4b42-a193-3706cecc9815")
+		)
+		(pin "2"
+			(uuid "7ee0c7c6-3f03-4ded-8c8f-45f2c42bfe34")
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(reference "C72")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 22.86 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e2789b4-3708-4ebd-b415-b095fe2e5222")
+		(property "Reference" "#PWR0166"
+			(at 22.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 22.86 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.86 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 22.86 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21858289-2a0d-4781-b399-6a86336d25e7")
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(reference "#PWR0166")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 22.86 40.64 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9fca361b-e994-4ca5-90a6-645980ba9f8a")
+		(property "Reference" "#PWR0167"
+			(at 22.86 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 22.86 45.212 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.86 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 22.86 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46b0555b-5592-4092-8180-e6907096a6a6")
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(reference "#PWR0167")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 189.23 17.78)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0ef36919-6b08-4924-b1e4-55b2aa739b9a")
+		(property "Sheetname" "rgb_led_unit5"
+			(at 189.23 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 189.23 23.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 189.23 20.32 180)
+			(uuid "509f7573-4bbb-4cff-a486-121eee052704")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 205.74 20.32 0)
+			(uuid "1c265cd4-1203-4cec-af2e-27824e53abd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130.81 17.78)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1ceb0dda-9097-40ad-adbe-fabad726088e")
+		(property "Sheetname" "rgb_led_unit3"
+			(at 130.81 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 130.81 23.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 130.81 20.32 180)
+			(uuid "a3ba8b7a-d5e5-49db-a5be-c9cb399598cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 147.32 20.32 0)
+			(uuid "b9e8410d-9ddb-4beb-8f20-abc4a99739ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 247.65 29.21)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1fbb431c-beda-4e9b-bad8-7314c595018e")
+		(property "Sheetname" "rgb_led_unit8"
+			(at 247.65 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 247.65 34.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 264.16 31.75 0)
+			(uuid "23d7bce9-3fe1-4f23-84fa-3206a9dcab5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_OUT" output
+			(at 247.65 31.75 180)
+			(uuid "460aaa74-bc3c-4fe4-a74d-bd415a8544d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 17.78)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2ffd0fc9-02bd-43e0-8a65-c1c6500761c4")
+		(property "Sheetname" "rgb_led_unit2"
+			(at 101.6 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 101.6 23.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 101.6 20.32 180)
+			(uuid "84d323fa-91ad-42f6-aeb9-9a580d1a6957")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 118.11 20.32 0)
+			(uuid "186c415d-e533-4fcf-bcb4-64d7379b7a80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 29.21)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "45feea87-c3f9-4368-857b-3ea6a3fc3c9c")
+		(property "Sheetname" "rgb_led_unit11"
+			(at 160.02 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 160.02 34.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 176.53 31.75 0)
+			(uuid "6bd5e53b-5610-4256-b0ec-37b0afe60302")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_OUT" output
+			(at 160.02 31.75 180)
+			(uuid "fb97e263-6cfb-43f4-bae4-881d770ad3ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 17.78)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4c2aa122-60ff-4d3a-8803-02af2ef1d2ee")
+		(property "Sheetname" "rgb_led_unit1"
+			(at 72.39 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 72.39 23.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 72.39 20.32 180)
+			(uuid "d0294d8e-11ad-46cd-bd26-5b86d96f1e72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 88.9 20.32 0)
+			(uuid "c1c0e2fd-24a8-40d9-86fa-d81d46da08cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 218.44 17.78)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4e93ced3-ba19-4bee-90f6-c8770db2807d")
+		(property "Sheetname" "rgb_led_unit6"
+			(at 218.44 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 218.44 23.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 218.44 20.32 180)
+			(uuid "5c6710b8-140e-4308-9acd-5a5b5259346d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 234.95 20.32 0)
+			(uuid "fdfbaa0a-7de2-4570-83bc-3c1de6346b53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 247.65 17.78)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "539336b6-d82e-4eb6-a38e-369e3cfc3e9a")
+		(property "Sheetname" "rgb_led_unit7"
+			(at 247.65 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 247.65 23.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 247.65 20.32 180)
+			(uuid "3a355e17-3ca2-467d-ab71-536c4b109c5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 264.16 20.32 0)
+			(uuid "a40d2941-0342-43d7-a5a2-a9f26fd3eb89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 29.21)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6a4d64b3-7bf5-4750-b796-dcb79731a586")
+		(property "Sheetname" "rgb_led_unit14"
+			(at 72.39 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 72.39 34.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 88.9 31.75 0)
+			(uuid "78e6e556-c728-42b9-a081-23e529f4ee38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_OUT" output
+			(at 72.39 31.75 180)
+			(uuid "c7caf8f5-91b7-43e9-9ca7-bb5d84644ab5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 29.21)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "70c684b5-6a8d-47c6-ad17-91d61a521ba9")
+		(property "Sheetname" "rgb_led_unit13"
+			(at 101.6 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 101.6 34.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 118.11 31.75 0)
+			(uuid "32f7f2c3-44bc-4039-be9f-01b23d93e10c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_OUT" output
+			(at 101.6 31.75 180)
+			(uuid "ec0d7040-6703-428a-bf76-42e91a136bb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 43.18 40.64)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7521115f-0b39-4929-928f-765179ed355f")
+		(property "Sheetname" "rgb_led_unit16"
+			(at 43.18 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 43.18 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 43.18 43.18 180)
+			(uuid "c4d3c01c-e32a-4a2d-ac36-f951ca1faa66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 59.69 43.18 0)
+			(uuid "b65b3021-5e9d-4998-9a56-b6d33bbfff7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 43.18 17.78)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7e861ac2-be02-4bd9-88be-62ceb9913672")
+		(property "Sheetname" "rgb_led_unit"
+			(at 43.18 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 43.18 23.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 43.18 20.32 180)
+			(uuid "3741f061-aa62-4d4e-a2b6-22b033147c3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 59.69 20.32 0)
+			(uuid "01e6180a-c9bb-4e3a-9201-136ba8187bae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130.81 29.21)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "81dcb08a-507e-4ea2-80bf-b13e78573eb8")
+		(property "Sheetname" "rgb_led_unit12"
+			(at 130.81 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 130.81 34.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 147.32 31.75 0)
+			(uuid "f2a2cf34-33b5-45e3-a974-905e3f0f3697")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_OUT" output
+			(at 130.81 31.75 180)
+			(uuid "1844ff5b-2af2-4f93-9ae8-2d2caceea481")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 40.64)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a201c0f3-a3c9-4a93-82b6-bdb787926679")
+		(property "Sheetname" "rgb_led_unit17"
+			(at 72.39 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 72.39 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 72.39 43.18 180)
+			(uuid "d5e43844-08aa-4e0c-a915-6b4c77c360ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 88.9 43.18 0)
+			(uuid "48abf098-1f6f-44c7-b8ed-c460cfde3795")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "21")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 17.78)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a5d26bbc-b658-40ca-bf57-b89bc4af9454")
+		(property "Sheetname" "rgb_led_unit4"
+			(at 160.02 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 160.02 23.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 160.02 20.32 180)
+			(uuid "c227f46a-7639-4e91-8b2e-d77f26c3d3de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 176.53 20.32 0)
+			(uuid "771c6add-3d67-4345-b5bd-809a8a9f7009")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 40.64)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a757f3c1-415a-4053-8d34-52850775b5fe")
+		(property "Sheetname" "rgb_led_unit18"
+			(at 101.6 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 101.6 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 101.6 43.18 180)
+			(uuid "24a85f68-9028-4b39-b768-6928edf7a371")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 118.11 43.18 0)
+			(uuid "62fd0276-0076-4cb2-9c22-24a6085e4e2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 189.23 29.21)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aebc0882-8a6d-40d9-b642-68cc532c5422")
+		(property "Sheetname" "rgb_led_unit10"
+			(at 189.23 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 189.23 34.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 205.74 31.75 0)
+			(uuid "4a987e69-49d9-49a6-8a49-f5daaee0f6b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_OUT" output
+			(at 189.23 31.75 180)
+			(uuid "22f7939f-8cb9-47e9-8118-4f54322a8d3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 189.23 40.64)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c6a518a7-6fa3-43e5-a5e5-c437b272bf4d")
+		(property "Sheetname" "rgb_led_unit21"
+			(at 189.23 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 189.23 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 189.23 43.18 180)
+			(uuid "210bc02b-5c7d-4584-a187-a71fc409431f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 205.74 43.18 0)
+			(uuid "523acb3e-8ca9-4463-8ed3-e89e79f3958a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "25")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 218.44 29.21)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ccdab91b-1597-4b7c-8246-c3355844340e")
+		(property "Sheetname" "rgb_led_unit9"
+			(at 218.44 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 218.44 34.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 234.95 31.75 0)
+			(uuid "1ca41153-568a-49ae-a87e-4d7a2156a548")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_OUT" output
+			(at 218.44 31.75 180)
+			(uuid "0a4243a0-68f4-4aa4-9010-76c1c68c2af9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 40.64)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d2bf6fbf-0361-4999-a13d-19d8dd588333")
+		(property "Sheetname" "rgb_led_unit20"
+			(at 160.02 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 160.02 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 160.02 43.18 180)
+			(uuid "8ff86cc4-fda8-4027-b17d-d2b36220f8c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 176.53 43.18 0)
+			(uuid "a5da7a5a-ccba-4bdb-bea9-36f7eefcc4a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "24")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130.81 40.64)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f5655acb-93bf-485c-86cc-98ae0c0c3575")
+		(property "Sheetname" "rgb_led_unit19"
+			(at 130.81 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 130.81 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 130.81 43.18 180)
+			(uuid "3cb05660-86e5-47a8-8e93-4f255b4308d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_OUT" output
+			(at 147.32 43.18 0)
+			(uuid "bdeba692-b228-4359-9696-5b9c2a5ea4c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "23")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 43.18 29.21)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f750647b-4e3f-4dcd-8dd3-76b8c281a1db")
+		(property "Sheetname" "rgb_led_unit15"
+			(at 43.18 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rgb_led_unit.kicad_sch"
+			(at 43.18 34.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_IN" input
+			(at 59.69 31.75 0)
+			(uuid "4042ee4b-9335-484e-a19b-2d0639406286")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_OUT" output
+			(at 43.18 31.75 180)
+			(uuid "2d869632-c179-4a5c-8cdc-540cd7d78ede")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KeyNode"
+				(path "/fe6a5449-1e14-451a-8b20-529ab95692f7/648c97df-0b8a-4672-9c74-62985c616688"
+					(page "19")
+				)
+			)
+		)
+	)
+)

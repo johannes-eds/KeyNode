@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "KeyNode") (type "KiCad") (uri "${KIPRJMOD}/KeyNode.kicad_sym") (options "") (descr ""))
+)
