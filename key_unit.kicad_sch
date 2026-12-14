@@ -718,6 +718,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "LP-filter values from: https://oshwhub.com/yateli/evb_halleffect_keyboard"
+		(exclude_from_sim no)
+		(at 40.132 54.102 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dcc6aa86-6843-4b59-a357-9b2d7349c47a")
+	)
 	(junction
 		(at 48.26 41.91)
 		(diameter 0)

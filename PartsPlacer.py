@@ -68,29 +68,43 @@ KEY_COMPONENTS = {
 # Additional component positions and rotations.
 EXTRA_COMPONENTS = {
     "U2": {"position": (PITCH_X / 2, -1.5 * PITCH_Y), "rotation": 0.0},
-    "U5": {"position": (1.5 * PITCH_X + 1-0.15, -1.5 * PITCH_Y), "rotation": 180.0},
+    "U5": {
+        "position": (
+            1.5 * PITCH_X + 1 - 0.35,
+            -1.5 * PITCH_Y - 0.25,
+        ),
+        "rotation": 180.0,
+    },
     "SW1": {"position": SW1_POSITION, "rotation": 180.0},
     "U1": {
-        "position": (1.5 * PITCH_X - 2 -.15, -(2.5 * PITCH_Y - 1)),
+        "position": (
+            1.5 * PITCH_X - 2 - 0.15,
+            -(2.5 * PITCH_Y - 1),
+        ),
         "rotation": -90.0,
     },
+    "U12": {"position": (4.0, -80.95), "rotation": 180.0},
+    "C74": {"position": (0.9275 + 0.5, -81.775), "rotation": -90.0},
+    "C73": {"position": (-0.125 + 0.5, -81.775), "rotation": -90.0},
+    "C75": {"position": (6.585, -80.475), "rotation": 90.0},
+    "NT1": {"position": (31.35, -46.6475), "rotation": 90.0},
 }
 
 # RGB components with absolute coordinates (x, y, rotation).
 RGB_COMPONENTS = {
-    "U4":      {"position": (19.4, -24.5), "rotation": 0.0},
-    "R9":      {"position": (21.85, -24.0), "rotation": 180.0},
-    "C13":     {"position": (21.85, -25.0), "rotation": 0.0},
+    "U4": {"position": (21.825, -22.775), "rotation": -90.0},
+    "R9": {"position": (22.325, -25.275), "rotation": 90.0},
+    "C13": {"position": (21.325, -25.275), "rotation": -90.0},
     "LED_EX1": {"position": (-4.1, -72), "rotation": 0.0},
-    "R12":     {"position": (0.2, -72), "rotation": 0.0},
-    "U6":      {"position": (0.04, -73.1), "rotation": 0.0},
-    "D9":      {"position": (-4.5, -78.5), "rotation": 180.0},
+    "R12": {"position": (0.2, -72), "rotation": 0.0},
+    "U6": {"position": (0.04, -73.1), "rotation": 0.0},
+    "D9": {"position": (-4.5 + 0.405, -78.5), "rotation": 180.0},
 }
 
 # SWD components with absolute coordinates (x, y, rotation).
 SWD_COMPONENTS = {
     "SWD1": {"position": (-4.1, -14.85), "rotation": 0.0},
-    "U11":  {"position": (-4.1, -21.35), "rotation": -90.0},
+    "U11": {"position": (-4.1, -21.5), "rotation": -90.0},
 }
 
 # Boot0 and debug jumpers with absolute coordinates (x, y, rotation).
@@ -101,22 +115,21 @@ JUMPER_COMPONENTS = {
 
 # LED capacitors with absolute coordinates (x, y, rotation).
 ABSOLUTE_LED_CAPS = {
-    "C17": {"position": (19.05, -71.7), "rotation": 0.0},
-    "C72": {"position": (19.05, 4.5), "rotation": 0.0},
+    "C17": {"position": (-4.5 + 0.405, -80.9), "rotation": 180.0},
 }
 
 # Status LED components at absolute positions, in millimetres.
 STATUS_LED_COMPONENTS = {
-    "D8":  {"position": (16.05, -14.5), "rotation": -90.0},
-    "D6":  {"position": (17.60, -14.5), "rotation": 90.0},
-    "D7":  {"position": (18.70, -14.5), "rotation": -90.0},
-    "D4":  {"position": (19.80, -14.5), "rotation": 90.0},
-    "D5":  {"position": (20.90, -14.5), "rotation": -90.0},
-    "D3":  {"position": (22.55, -14.5), "rotation": 90.0},
-    "R8":  {"position": (22.55, -16.7), "rotation": -90.0},
-    "D1":  {"position": (23.65, -14.5), "rotation": 90.0},
-    "R5":  {"position": (23.65, -16.7), "rotation": -90.0},
-    "R13": {"position": (16.60, -13.0), "rotation": 0.0},
+    "D8": {"position": (16.05 + 1.9, -14.5 + 0.15), "rotation": -90.0},
+    "D6": {"position": (17.60 + 1.9, -14.5 + 0.15), "rotation": 90.0},
+    "D7": {"position": (18.70 + 1.9, -14.5 + 0.15), "rotation": -90.0},
+    "D4": {"position": (19.80 + 1.9, -14.5 + 0.15), "rotation": 90.0},
+    "D5": {"position": (20.90 + 1.9, -14.5 + 0.15), "rotation": -90.0},
+    "D3": {"position": (22.55 + 1.9, -14.5 + 0.15), "rotation": 90.0},
+    "R8": {"position": (22.55 + 1.9, -16.7 + 0.15), "rotation": -90.0},
+    "D1": {"position": (23.65 + 1.9, -14.5 + 0.15), "rotation": 90.0},
+    "R5": {"position": (23.65 + 1.9, -16.7 + 0.15), "rotation": -90.0},
+    "R13": {"position": (16.60 + 1.9, -12.9 + 0.15), "rotation": 0.0},
 }
 
 # MCU quartz components relative to U2, in millimetres.
@@ -129,32 +142,32 @@ MCU_QUARTZ_COMPONENTS = {
 
 # MCU decoupling components relative to U2, in millimetres.
 MCU_DECOUPLING_COMPONENTS = {
-    "C4":  {"offset": (3.2, 6.7), "rotation": 180.0},
-    "C5":  {"offset": (-2.73, -6.15), "rotation": -90.0},
-    "C6":  {"offset": (4.75, -4.15), "rotation": 0.0},
-    "C7":  {"offset": (3.2, 5.7), "rotation": 180.0},
+    "C4": {"offset": (3.2, 6.7), "rotation": 180.0},
+    "C5": {"offset": (-2.73, -6.15), "rotation": -90.0},
+    "C6": {"offset": (4.75, -4.15), "rotation": 0.0},
+    "C7": {"offset": (3.2, 5.7), "rotation": 180.0},
     "C10": {"offset": (-6.15, 2.75), "rotation": 180.0},
-    "C9":  {"offset": (-6.15, 3.75), "rotation": 180.0},
+    "C9": {"offset": (-6.15, 3.75), "rotation": 180.0},
     "FB1": {"offset": (-6.15, 5.15), "rotation": 0.0},
     "C12": {"offset": (-7.6, 3.25), "rotation": -90.0},
 }
 
 # Supply components relative to U1, in millimetres.
 SUPPLY_COMPONENTS = {
-    "R3":  {"offset": (-1.4, -5.0), "rotation": 180.0},
-    "R2":  {"offset": (4.5, 3.75), "rotation": 180.0},
-    "R1":  {"offset": (4.5, 2.2), "rotation": 180.0},
-    "D2":  {"offset": (3.6, -2.8), "rotation": 90.0},
-    "C8":  {"offset": (5.7, -5.0), "rotation": 0.0},
-    "U3":  {"offset": (5.7, -2.8), "rotation": -90.0},
+    "R3": {"offset": (-1.4, -5.0), "rotation": 180.0},
+    "R2": {"offset": (4.5, 3.75), "rotation": 180.0},
+    "R1": {"offset": (4.5, 2.2), "rotation": 180.0},
+    "D2": {"offset": (3.6, -2.8), "rotation": 90.0},
+    "C8": {"offset": (5.7, -5.0), "rotation": 0.0},
+    "U3": {"offset": (5.7, -2.8), "rotation": -90.0},
     "C11": {"offset": (5.7, -0.6), "rotation": 0.0},
-    "C2":  {"offset": (1.9, -4.325), "rotation": 180.0},
+    "C2": {"offset": (1.9, -4.325), "rotation": 180.0},
 }
 
 # CH334U components relative to U5, in millimetres.
 CH334U_COMPONENTS = {
-    "Y2":  {"offset": (4.4, 6.4), "rotation": 180.0},
-    "C14": {"offset": (4.7, -3.95), "rotation": 180.0},
+    "Y2": {"offset": (4.4, 6.4), "rotation": 180.0},
+    "C14": {"offset": (4.7 - 1.4 + 1.0, -3.95 - 0.8), "rotation": 90.0},
     "C15": {"offset": (-4.225, -0.8), "rotation": 90.0},
     "C16": {"offset": (-5.2, -0.8), "rotation": 90.0},
     "R11": {"offset": (-4.7, 0.95), "rotation": 0.0},
@@ -174,9 +187,9 @@ RESET_COMPONENTS = {
     "R14": {"offset": (-2.2, -3.775), "rotation": -90.0},
     "R15": {"offset": (-1.2, -3.775), "rotation": 90.0},
     "R20": {"offset": (-0.2, -3.775), "rotation": 90.0},
-    "Q1":  {"offset": (-4.1, -6.5), "rotation": 180.0},
+    "Q1": {"offset": (-4.1, -6.5), "rotation": 180.0},
     "R19": {"offset": (-1.15, -5.35), "rotation": 0.0},
-    "Q2":  {"offset": (0.75, -6.5), "rotation": 180.0},
+    "Q2": {"offset": (0.75, -6.5), "rotation": 180.0},
     "R21": {"offset": (3.25, -6.0), "rotation": 90.0},
     "R16": {"offset": (4.55, -4.6), "rotation": -90.0},
     "C18": {"offset": (5.0, -8.5), "rotation": -90.0},
@@ -207,7 +220,8 @@ USB_PLACEMENTS = {
 
 # Offsets and rotations for USB-associated components.
 USB_D_OFFSET = (0.0, -6.5)
-USB_U_OFFSET = (0.0, -8.7)
+USB_U_OFFSET = (0.125, -8.7)
+USB_U_X_ADJUSTMENT = 0
 USB_D_ROTATION = 180.0
 USB_U_ROTATION = 90.0
 
@@ -217,6 +231,16 @@ USB_ATTACHED_COMPONENTS = {
     "USB3": {"D": "D13", "U": "U9"},
     "USB4": {"D": "D14", "U": "U10"},
 }
+
+# USB capacitors: identical position and orientation relative to each port.
+# These are relative offsets only; no absolute target coordinates are used.
+USB_CAPACITORS = {
+    "USB2": "C76",
+    "USB3": "C77",
+    "USB4": "C78",
+}
+USB_CAP_OFFSET = (-4.6, 0.55)
+USB_CAP_ROTATION_OFFSET = -90.0
 
 # Mounting holes at the centres of the four corner 2x2 sensor groups.
 HOLE_ORDER = ["H1", "H2", "H3", "H4"]
@@ -230,36 +254,29 @@ HOLE_POSITIONS = {
 # LED positions and rotations, reassigned to match the numbering in the image.
 LED_COMPONENTS = {
     # Horizontal gaps, top to bottom; left LED then right LED.
-    "LED18": {"position": (0.5 * PITCH_X,  0 * PITCH_Y), "rotation": 90.0},
-    "LED17": {"position": (1.5 * PITCH_X,  0 * PITCH_Y), "rotation": 90.0},
-
-    "LED8":  {"position": (0.5 * PITCH_X, -1 * PITCH_Y), "rotation": -90.0},
-    "LED6":  {"position": (1.5 * PITCH_X, -1 * PITCH_Y), "rotation": 90.0},
-
-    "LED9":  {"position": (0.5 * PITCH_X, -2 * PITCH_Y), "rotation": -90.0},
-    "LED5":  {"position": (1.5 * PITCH_X, -2 * PITCH_Y), "rotation": 90.0},
-
+    "LED18": {"position": (0.5 * PITCH_X, 0 * PITCH_Y), "rotation": 90.0},
+    "LED17": {"position": (1.5 * PITCH_X, 0 * PITCH_Y), "rotation": 90.0},
+    "LED8": {"position": (0.5 * PITCH_X, -1 * PITCH_Y), "rotation": -90.0},
+    "LED6": {"position": (1.5 * PITCH_X, -1 * PITCH_Y), "rotation": 90.0},
+    "LED9": {"position": (0.5 * PITCH_X, -2 * PITCH_Y), "rotation": -90.0},
+    "LED5": {"position": (1.5 * PITCH_X, -2 * PITCH_Y), "rotation": 90.0},
     "LED10": {"position": (0.5 * PITCH_X, -3 * PITCH_Y), "rotation": -90.0},
-    "LED4":  {"position": (1.5 * PITCH_X, -3 * PITCH_Y), "rotation": 90.0},
-
+    "LED4": {"position": (1.5 * PITCH_X, -3 * PITCH_Y), "rotation": 90.0},
     "LED11": {"position": (0.5 * PITCH_X, -4 * PITCH_Y), "rotation": -90.0},
     "LED12": {"position": (1.5 * PITCH_X, -4 * PITCH_Y), "rotation": -90.0},
 
     # Vertical gaps, top to bottom; left, centre, then right.
     "LED19": {"position": (0 * PITCH_X, -0.5 * PITCH_Y), "rotation": 0.0},
-    "LED7":  {"position": (1 * PITCH_X, -0.5 * PITCH_Y), "rotation": 180.0},
+    "LED7": {"position": (1 * PITCH_X, -0.5 * PITCH_Y), "rotation": 180.0},
     "LED16": {"position": (2 * PITCH_X, -0.5 * PITCH_Y), "rotation": 180.0},
-
     "LED20": {"position": (0 * PITCH_X, -1.5 * PITCH_Y), "rotation": 0.0},
-    "LED1":  {"position": (1 * PITCH_X, -1.5 * PITCH_Y), "rotation": 180.0},
+    "LED1": {"position": (1 * PITCH_X, -1.5 * PITCH_Y), "rotation": 180.0},
     "LED15": {"position": (2 * PITCH_X, -1.5 * PITCH_Y), "rotation": 180.0},
-
     "LED21": {"position": (0 * PITCH_X, -2.5 * PITCH_Y), "rotation": 0.0},
-    "LED2":  {"position": (1 * PITCH_X, -2.5 * PITCH_Y), "rotation": 180.0},
+    "LED2": {"position": (1 * PITCH_X, -2.5 * PITCH_Y), "rotation": 180.0},
     "LED14": {"position": (2 * PITCH_X, -2.5 * PITCH_Y), "rotation": 180.0},
-
     "LED22": {"position": (0 * PITCH_X, -3.5 * PITCH_Y), "rotation": 0.0},
-    "LED3":  {"position": (1 * PITCH_X, -3.5 * PITCH_Y), "rotation": 0.0},
+    "LED3": {"position": (1 * PITCH_X, -3.5 * PITCH_Y), "rotation": 0.0},
     "LED13": {"position": (2 * PITCH_X, -3.5 * PITCH_Y), "rotation": 180.0},
 }
 
@@ -331,6 +348,7 @@ def get_placed_references(key_cap_refs, key_resistor_refs, led_cap_refs):
         | set(USB_RESISTORS)
         | set(RESET_COMPONENTS)
         | set(USB_PLACEMENTS)
+        | set(USB_CAPACITORS.values())
         | usb_attached_refs
     )
 
@@ -358,16 +376,14 @@ def place_relative_components(by_ref, components, origin_x, origin_y):
         by_ref[ref]["Rot"] = str(settings["rotation"] % 360.0)
 
 
-def original_cap_rotation(rows, cap_ref):
-    """Get an input component's original rotation, defaulting to zero."""
-    for row in rows:
-        if row["Ref"] == cap_ref:
-            return row.get("Rot", "")
-    return ""
-
-
-def place_components(rows, by_ref, key_cap_refs, key_resistor_refs, led_cap_refs):
+def place_components(
+    by_ref,
+    key_cap_refs,
+    key_resistor_refs,
+    led_cap_refs,
+):
     """Assign positions and rotations to the configured components."""
+
     # Place keys and their associated capacitors and resistors.
     for ref, settings in KEY_COMPONENTS.items():
         x, y = settings["position"]
@@ -411,7 +427,7 @@ def place_components(rows, by_ref, key_cap_refs, key_resistor_refs, led_cap_refs
         by_ref[ref]["PosY"] = str(hole_y + dy)
         by_ref[ref]["Rot"] = str(settings["rotation"] % 360.0)
 
-    # Place additional components, including U2, U5, and U1.
+    # Place additional components, including NT1 at its absolute position.
     for ref, settings in EXTRA_COMPONENTS.items():
         x, y = settings["position"]
         by_ref[ref]["PosX"] = str(x)
@@ -485,11 +501,24 @@ def place_components(rows, by_ref, key_cap_refs, key_resistor_refs, led_cap_refs
 
         for role, component_ref in components.items():
             (offset_x, offset_y), rotation = component_settings[role]
+            x_adjustment = USB_U_X_ADJUSTMENT if role == "U" else 0.0
+
             by_ref[component_ref]["PosX"] = str(
-                usb_x + mirror_x * offset_x
+                usb_x + mirror_x * offset_x + x_adjustment
             )
             by_ref[component_ref]["PosY"] = str(usb_y + offset_y)
             by_ref[component_ref]["Rot"] = str(rotation % 360.0)
+
+    # Place C76, C77, and C78 relative to USB2, USB3, and USB4.
+    for usb_ref, cap_ref in USB_CAPACITORS.items():
+        usb = by_ref[usb_ref]
+        dx, dy = USB_CAP_OFFSET
+
+        by_ref[cap_ref]["PosX"] = str(float(usb["PosX"]) + dx)
+        by_ref[cap_ref]["PosY"] = str(float(usb["PosY"]) + dy)
+        by_ref[cap_ref]["Rot"] = str(
+            (float(usb["Rot"]) + USB_CAP_ROTATION_OFFSET) % 360.0
+        )
 
     # Place LEDs.
     for ref, settings in LED_COMPONENTS.items():
@@ -499,25 +528,20 @@ def place_components(rows, by_ref, key_cap_refs, key_resistor_refs, led_cap_refs
         by_ref[ref]["PosY"] = str(y)
         by_ref[ref]["Rot"] = str(led_rotation)
 
-    # Place each generated LED capacitor relative to its LED.
+    # Place each LED capacitor relative to its LED.
     for led_ref, cap_ref in zip(LED_ORDER, led_cap_refs):
         led = by_ref[led_ref]
         cap = by_ref[cap_ref]
         led_rotation = get_rotation(led)
 
+        # Rotate the capacitor's position offset with the LED.
         dx, dy = rotate_offset(LED_CAP_OFFSET, led_rotation)
         cap["PosX"] = str(float(led["PosX"]) + dx)
         cap["PosY"] = str(float(led["PosY"]) + dy)
 
-        original_rotation = get_rotation(
-            {"Rot": original_cap_rotation(rows, cap_ref)}
-        )
+        # Set capacitor orientation from LED rotation and configured offset.
         cap["Rot"] = str(
-            (
-                original_rotation
-                + led_rotation
-                + LED_CAP_ROTATION_OFFSET
-            ) % 360.0
+            (led_rotation + LED_CAP_ROTATION_OFFSET) % 360.0
         )
 
 
@@ -630,6 +654,12 @@ def show_preview(rows, by_ref, key_cap_refs, key_resistor_refs, led_cap_refs):
         "USB diodes and ICs",
         annotate=True,
     )
+    scatter_refs(
+        list(USB_CAPACITORS.values()),
+        "v",
+        "USB capacitors",
+        annotate=True,
+    )
 
     placed_refs = get_placed_references(
         key_cap_refs, key_resistor_refs, led_cap_refs
@@ -692,7 +722,6 @@ def main():
     by_ref = validate_references(rows, placed_refs)
 
     place_components(
-        rows,
         by_ref,
         key_cap_refs,
         key_resistor_refs,

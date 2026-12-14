@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.2,
-          "width": 1.4
+          "height": 0.5,
+          "width": 0.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -63,7 +63,7 @@
           "min_clearance": 0.15,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -128,18 +128,18 @@
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
-        "text_thickness": "warning",
+        "text_thickness": "ignore",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
@@ -224,6 +224,7 @@
         0.35,
         0.4,
         0.5,
+        0.6,
         0.75
       ],
       "tuning_pattern_settings": {
@@ -526,7 +527,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -562,35 +563,35 @@
     "netclass_patterns": [
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface3/USB_D-"
+        "pattern": "/usb_interface_in/USB_D-"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface3/USB_D+"
+        "pattern": "/usb_interface_in/USB_D+"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface/USB_D-"
+        "pattern": "/usb_interface_out/USB_D-"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface/USB_D+"
+        "pattern": "/usb_interface_out/USB_D+"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface2/USB_D-"
+        "pattern": "/usb_interface_out1/USB_D-"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface2/USB_D+"
+        "pattern": "/usb_interface_out1/USB_D+"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface1/USB_D-"
+        "pattern": "/usb_interface_out2/USB_D-"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface1/USB_D+"
+        "pattern": "/usb_interface_out2/USB_D+"
       },
       {
         "netclass": "DIFF_90",
@@ -848,19 +849,19 @@
     ],
     [
       "74f557ed-daf6-4413-a077-111301d3cb52",
-      "usb_interface"
+      "usb_interface_in"
     ],
     [
       "f8b50e8d-f8ba-4d64-b8a7-78273eff9591",
-      "usb_interface1"
+      "usb_interface_out"
     ],
     [
       "cd4c521f-cebc-45c2-ab03-e3506441a05e",
-      "usb_interface2"
+      "usb_interface_out1"
     ],
     [
       "872975d7-8bd5-4bcc-b9cc-0beac0924c05",
-      "usb_interface3"
+      "usb_interface_out2"
     ],
     [
       "2f1f83aa-0eb6-4d24-bafe-949ff50acce0",
