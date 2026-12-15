@@ -743,7 +743,7 @@
         "uuid": "fe6a5449-1e14-451a-8b20-529ab95692f7"
       }
     ],
-    "used_designators": "",
+    "used_designators": "D11-15,#PWR106-110,#PWR112-118,#PWR166-168,#PWR170-173,C73-83,U7-10,U12-14,USB1-5",
     "variants": []
   },
   "sheets": [

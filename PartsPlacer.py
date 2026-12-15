@@ -167,7 +167,7 @@ SUPPLY_COMPONENTS = {
 # CH334U components relative to U5, in millimetres.
 CH334U_COMPONENTS = {
     "Y2": {"offset": (4.4, 6.4), "rotation": 180.0},
-    "C14": {"offset": (4.7 - 1.4 + 1.0, -3.95 - 0.8), "rotation": 90.0},
+    "C14": {"offset": (3.125, -5.55), "rotation": 90.0},
     "C15": {"offset": (-4.225, -0.8), "rotation": 90.0},
     "C16": {"offset": (-5.2, -0.8), "rotation": 90.0},
     "R11": {"offset": (-4.7, 0.95), "rotation": 0.0},
@@ -232,15 +232,21 @@ USB_ATTACHED_COMPONENTS = {
     "USB4": {"D": "D14", "U": "U10"},
 }
 
-# USB capacitors: identical position and orientation relative to each port.
-# These are relative offsets only; no absolute target coordinates are used.
-USB_CAPACITORS = {
-    "USB2": "C76",
-    "USB3": "C77",
-    "USB4": "C78",
-}
-USB_CAP_OFFSET = (-4.6, 0.55)
+# USB capacitors: offsets are relative to the USB connector.
+USB_CAP_OFFSET = (-4.55, 0.55)
+USB_CAP_OFFSET_2 = (-6.85, 0.55)
+USB_CAP_OFFSET_3 = (-9.15, 0.55)
 USB_CAP_ROTATION_OFFSET = -90.0
+
+USB_CAPACITORS = {
+    "USB2": [("C76", USB_CAP_OFFSET), ("C79", USB_CAP_OFFSET_2)],
+    "USB3": [("C77", USB_CAP_OFFSET), ("C80", USB_CAP_OFFSET_2)],
+    "USB4": [
+        ("C78", USB_CAP_OFFSET),
+        ("C81", USB_CAP_OFFSET_2),
+        ("C82", USB_CAP_OFFSET_3),
+    ],
+}
 
 # Mounting holes at the centres of the four corner 2x2 sensor groups.
 HOLE_ORDER = ["H1", "H2", "H3", "H4"]
@@ -326,6 +332,11 @@ def get_placed_references(key_cap_refs, key_resistor_refs, led_cap_refs):
         for components in USB_ATTACHED_COMPONENTS.values()
         for ref in components.values()
     }
+    usb_cap_refs = {
+        cap_ref
+        for capacitors in USB_CAPACITORS.values()
+        for cap_ref, _ in capacitors
+    }
 
     return (
         set(KEY_COMPONENTS)
@@ -348,7 +359,7 @@ def get_placed_references(key_cap_refs, key_resistor_refs, led_cap_refs):
         | set(USB_RESISTORS)
         | set(RESET_COMPONENTS)
         | set(USB_PLACEMENTS)
-        | set(USB_CAPACITORS.values())
+        | usb_cap_refs
         | usb_attached_refs
     )
 
@@ -427,7 +438,7 @@ def place_components(
         by_ref[ref]["PosY"] = str(hole_y + dy)
         by_ref[ref]["Rot"] = str(settings["rotation"] % 360.0)
 
-    # Place additional components, including NT1 at its absolute position.
+    # Place additional components.
     for ref, settings in EXTRA_COMPONENTS.items():
         x, y = settings["position"]
         by_ref[ref]["PosX"] = str(x)
@@ -454,7 +465,7 @@ def place_components(
     u1_y = float(by_ref["U1"]["PosY"])
     place_relative_components(by_ref, SUPPLY_COMPONENTS, u1_x, u1_y)
 
-    # Place MCU quartz, MCU decoupling, and USB resistors relative to U2.
+    # Place MCU components and USB resistors relative to U2.
     u2_x = float(by_ref["U2"]["PosX"])
     u2_y = float(by_ref["U2"]["PosY"])
     place_relative_components(by_ref, MCU_QUARTZ_COMPONENTS, u2_x, u2_y)
@@ -509,16 +520,15 @@ def place_components(
             by_ref[component_ref]["PosY"] = str(usb_y + offset_y)
             by_ref[component_ref]["Rot"] = str(rotation % 360.0)
 
-    # Place C76, C77, and C78 relative to USB2, USB3, and USB4.
-    for usb_ref, cap_ref in USB_CAPACITORS.items():
+    # Place USB capacitors relative to their connectors.
+    for usb_ref, capacitors in USB_CAPACITORS.items():
         usb = by_ref[usb_ref]
-        dx, dy = USB_CAP_OFFSET
-
-        by_ref[cap_ref]["PosX"] = str(float(usb["PosX"]) + dx)
-        by_ref[cap_ref]["PosY"] = str(float(usb["PosY"]) + dy)
-        by_ref[cap_ref]["Rot"] = str(
-            (float(usb["Rot"]) + USB_CAP_ROTATION_OFFSET) % 360.0
-        )
+        for cap_ref, (dx, dy) in capacitors:
+            by_ref[cap_ref]["PosX"] = str(float(usb["PosX"]) + dx)
+            by_ref[cap_ref]["PosY"] = str(float(usb["PosY"]) + dy)
+            by_ref[cap_ref]["Rot"] = str(
+                (float(usb["Rot"]) + USB_CAP_ROTATION_OFFSET) % 360.0
+            )
 
     # Place LEDs.
     for ref, settings in LED_COMPONENTS.items():
@@ -534,12 +544,9 @@ def place_components(
         cap = by_ref[cap_ref]
         led_rotation = get_rotation(led)
 
-        # Rotate the capacitor's position offset with the LED.
         dx, dy = rotate_offset(LED_CAP_OFFSET, led_rotation)
         cap["PosX"] = str(float(led["PosX"]) + dx)
         cap["PosY"] = str(float(led["PosY"]) + dy)
-
-        # Set capacitor orientation from LED rotation and configured offset.
         cap["Rot"] = str(
             (led_rotation + LED_CAP_ROTATION_OFFSET) % 360.0
         )
@@ -576,6 +583,11 @@ def show_preview(rows, by_ref, key_cap_refs, key_resistor_refs, led_cap_refs):
         ref
         for components in USB_ATTACHED_COMPONENTS.values()
         for ref in components.values()
+    ]
+    usb_cap_ref_list = [
+        cap_ref
+        for capacitors in USB_CAPACITORS.values()
+        for cap_ref, _ in capacitors
     ]
 
     scatter_refs(list(KEY_COMPONENTS), "o", "Hall sensors", annotate=True)
@@ -655,7 +667,7 @@ def show_preview(rows, by_ref, key_cap_refs, key_resistor_refs, led_cap_refs):
         annotate=True,
     )
     scatter_refs(
-        list(USB_CAPACITORS.values()),
+        usb_cap_ref_list,
         "v",
         "USB capacitors",
         annotate=True,
