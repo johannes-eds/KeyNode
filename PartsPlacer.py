@@ -83,10 +83,10 @@ EXTRA_COMPONENTS = {
         ),
         "rotation": -90.0,
     },
-    "U12": {"position": (4.0, -80.95), "rotation": 180.0},
-    "C74": {"position": (0.9275 + 0.5, -81.775), "rotation": -90.0},
-    "C73": {"position": (-0.125 + 0.5, -81.775), "rotation": -90.0},
-    "C75": {"position": (6.585, -80.475), "rotation": 90.0},
+    "U12": {"position": (9.525, -81.5), "rotation": 180.0},
+    "C74": {"position": (7.675, -82), "rotation": 90.0},
+    "C73": {"position": (7.675-0.975, -82), "rotation": 90.0},
+    "R38": {"position": (11.3825, -82), "rotation": -90.0},
     "NT1": {"position": (31.35, -46.6475), "rotation": 90.0},
 }
 

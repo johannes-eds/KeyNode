@@ -225,7 +225,8 @@
         0.4,
         0.5,
         0.6,
-        0.75
+        0.75,
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -521,7 +522,7 @@
   },
   "meta": {
     "filename": "KeyNode.kicad_pro",
-    "version": 3
+    "version": 1
   },
   "net_settings": {
     "classes": [
@@ -536,70 +537,75 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
-        "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       },
       {
+        "bus_width": 12,
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.24,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
         "name": "DIFF_90",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "tuning_profile": ""
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
-      "version": 5
+      "version": 3
     },
     "net_colors": null,
     "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface_in/USB_D-"
+        "pattern": "/USB_IN_D+"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface_in/USB_D+"
+        "pattern": "/USB_IN_D-"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface_out/USB_D-"
+        "pattern": "/USB_OUT4_D-"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface_out/USB_D+"
+        "pattern": "/USB_OUT4_D+"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface_out1/USB_D-"
+        "pattern": "/USB_OUT3_D+"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface_out1/USB_D+"
+        "pattern": "/USB_OUT3_D-"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface_out2/USB_D-"
+        "pattern": "/USB_OUT2_D+"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/usb_interface_out2/USB_D+"
+        "pattern": "/USB_OUT2_D-"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/USB_D1-"
+        "pattern": "/USB_OUT1_D-"
       },
       {
         "netclass": "DIFF_90",
-        "pattern": "/USB_D1+"
+        "pattern": "/USB_OUT1_D+"
       },
       {
         "netclass": "DIFF_90",
@@ -743,7 +749,7 @@
         "uuid": "fe6a5449-1e14-451a-8b20-529ab95692f7"
       }
     ],
-    "used_designators": "D11-15,#PWR106-110,#PWR112-118,#PWR166-168,#PWR170-173,C73-83,U7-10,U12-14,USB1-5",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -846,26 +852,6 @@
     [
       "c6a518a7-6fa3-43e5-a5e5-c437b272bf4d",
       "rgb_led_unit21"
-    ],
-    [
-      "74f557ed-daf6-4413-a077-111301d3cb52",
-      "usb_interface_in"
-    ],
-    [
-      "f8b50e8d-f8ba-4d64-b8a7-78273eff9591",
-      "usb_interface_out"
-    ],
-    [
-      "cd4c521f-cebc-45c2-ab03-e3506441a05e",
-      "usb_interface_out1"
-    ],
-    [
-      "872975d7-8bd5-4bcc-b9cc-0beac0924c05",
-      "usb_interface_out2"
-    ],
-    [
-      "2f1f83aa-0eb6-4d24-bafe-949ff50acce0",
-      "swd_interface"
     ],
     [
       "89844fa7-a2f0-43ed-993a-ec6337c20fb0",
