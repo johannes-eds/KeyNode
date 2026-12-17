@@ -7461,7 +7461,7 @@
 		)
 		(uuid "7adb7c3a-8c50-4b6d-9939-8303761e6677")
 	)
-	(text "~2.5mW"
+	(text "~25mW"
 		(exclude_from_sim no)
 		(at 162.814 32.258 0)
 		(effects
@@ -7525,16 +7525,6 @@
 			(justify right)
 		)
 		(uuid "e20f1ebe-4ab9-453d-9026-ccf12cb4d7f2")
-	)
-	(text "check footprint"
-		(exclude_from_sim no)
-		(at 48.26 210.566 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "e8bb2398-bb9b-45af-b4c6-f4b94db49c49")
 	)
 	(text "Analog operating voltage (VDDA) supply"
 		(exclude_from_sim no)
@@ -13561,7 +13551,7 @@
 				)
 			)
 		)
-		(property "Value" "0.01"
+		(property "Value" "0.1"
 			(at 166.37 26.2636 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14464,6 +14454,39 @@
 		)
 		(property "Description" "USB HUB controller, QSOP-28"
 			(at 91.186 190.246 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "WCH"
+			(at 91.44 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CH334U"
+			(at 91.44 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C5187524"
+			(at 91.44 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
