@@ -2256,7 +2256,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY"
+		(property "Manufacturer" "ST(Semtech)"
 			(at 34.29 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -2267,7 +2267,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "1N4148WS-E3-08"
+		(property "Manufacturer Part Number" "1N4148WS"
 			(at 34.29 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -2278,7 +2278,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C129905"
+		(property "LCSC Part Number" "C57759"
 			(at 34.29 22.86 0)
 			(hide yes)
 			(show_name no)

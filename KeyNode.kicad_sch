@@ -14078,7 +14078,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "KeyNode:LED_0402_1005Metric"
 			(at 33.02 180.34 90)
 			(hide yes)
 			(show_name no)
@@ -14486,6 +14486,17 @@
 			)
 		)
 		(property "LCSC Part Number" "C5187524"
+			(at 91.44 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "-90"
 			(at 91.44 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -15251,6 +15262,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 36.83 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "b3f43b62-6460-42b9-8af2-de594b1c62e3")
 		)
@@ -15604,7 +15626,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "KeyNode:LED_0402_1005Metric"
 			(at 33.02 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -16161,7 +16183,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "KeyNode:LED_0402_1005Metric"
 			(at 218.44 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -16815,6 +16837,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 173.99 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "cf33cb04-91d3-4875-8ba7-84c11d4fbcbd")
 		)
@@ -16871,7 +16904,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "KeyNode:LED_0402_1005Metric"
 			(at 33.02 198.12 90)
 			(hide yes)
 			(show_name no)
@@ -18580,6 +18613,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 173.99 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "6a57ef02-3a03-4f66-b044-297a69563e9c")
 		)
@@ -19739,7 +19783,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "KeyNode:LED_0402_1005Metric"
 			(at 33.02 193.04 90)
 			(hide yes)
 			(show_name no)
@@ -20499,6 +20543,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 173.99 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "e08096c4-1352-4a1c-ac3c-2b235f7f13b1")
 		)
@@ -21189,7 +21244,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "KeyNode:LED_0402_1005Metric"
 			(at 25.4 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -21246,6 +21301,17 @@
 		)
 		(property "LCSC Part Number" "C434450"
 			(at 25.4 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 25.4 160.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24232,7 +24298,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "KeyNode:LED_0402_1005Metric"
 			(at 289.56 36.83 90)
 			(hide yes)
 			(show_name no)
