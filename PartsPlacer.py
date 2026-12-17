@@ -104,7 +104,7 @@ RGB_COMPONENTS = {
 # SWD components with absolute coordinates (x, y, rotation).
 SWD_COMPONENTS = {
     "SWD1": {"position": (-4.1, -14.85), "rotation": 0.0},
-    "U11": {"position": (-4.1, -21.5), "rotation": -90.0},
+    "U11": {"position": (-4.1, -21.5), "rotation": 90.0},
 }
 
 # Boot0 and debug jumpers with absolute coordinates (x, y, rotation).
