@@ -85,7 +85,7 @@ EXTRA_COMPONENTS = {
     },
     "U12": {"position": (9.525, -81.5), "rotation": 180.0},
     "C74": {"position": (7.675, -82), "rotation": 90.0},
-    "C73": {"position": (7.675-0.975, -82), "rotation": 90.0},
+    "C73": {"position": (7.675-0.975-0.275, -81.705), "rotation": 90.0},
     "R38": {"position": (11.3825, -82), "rotation": -90.0},
     "NT1": {"position": (31.35, -46.6475), "rotation": 90.0},
 }
@@ -169,7 +169,7 @@ CH334U_COMPONENTS = {
     "Y2": {"offset": (4.4, 6.4), "rotation": 180.0},
     "C14": {"offset": (3.125, -5.55), "rotation": 90.0},
     "C15": {"offset": (-4.225, -0.8), "rotation": 90.0},
-    "C16": {"offset": (-5.2, -0.8), "rotation": 90.0},
+    "C16": {"offset": (-5.5, -1.095), "rotation": 90.0},
     "R11": {"offset": (-4.7, 0.95), "rotation": 0.0},
     "R10": {"offset": (-4.7, 1.95), "rotation": 0.0},
 }
